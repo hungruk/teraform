@@ -1,0 +1,3 @@
+SHA256(ubuntu-jammy-22.04-cloudimg.vmdk)= d5a2900c208b0fb67946dd0065f1d9c94c1d254b25bc966ddfb3b4cab011ed3c
+SHA256(ubuntu-jammy-22.04-cloudimg-configdrive.vmdk)= c9bc750d00bea3f610ec560b1f4bc546725a439330b8f702127edb1ed2f5475e
+SHA256(box.ovf)= 2d28330438f4c8512c7e1db1c52e8dfb5c47f27380ca8bfe8083921f44ab1885
