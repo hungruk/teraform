@@ -28,3 +28,11 @@ module "nginx_server_2" {
   external_port  = 8082
   image_name     = "nginx:alpine"
 }
+
+# Troisième conteneur Nginx (pour l'exercice 4.2)
+module "nginx_server_3" {
+  source        = "./modules/nginx"
+  container_name = "nginx-server-3"
+  external_port  = 8083
+  image_name     = "nginx:stable"
+}

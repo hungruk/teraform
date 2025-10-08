@@ -9,3 +9,7 @@ output "server2_url" {
   description = "URL du deuxième serveur"
   value       = module.nginx_server_2.access_url
 }
+output "server3_url" {
+  description = "URL du troisième serveur"
+  value       = module.nginx_server_3.access_url
+}
